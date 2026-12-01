@@ -149,3 +149,33 @@
 2026-11-30 22:35:52 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-11-30 22:35:52 UTC | INFO | Loaded prices from alpaca: 1 tickers, 10 days (2026-11-16 to 2026-11-30)
 2026-11-30 22:35:52 UTC | INFO | Logged 2026-11-30: bot $10000.00 | SPY benchmark $10238.17 | cash $10000.00 | 0 holdings
+2026-12-01 16:05:57 UTC | INFO | ============================================================
+2026-12-01 16:05:57 UTC | INFO | REBALANCE (daily) starting (force=False)
+2026-12-01 16:05:57 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-01 16:05:58 UTC | INFO | Downloaded S&P 500 list: 503 tickers
+2026-12-01 16:06:01 UTC | INFO | Loaded prices from alpaca: 504 tickers, 289 days (2025-10-07 to 2026-11-30)
+2026-12-01 16:06:01 UTC | INFO | Crash filter: SPY $732.92 vs 200-day average $731.26 -> OK, invest
+2026-12-01 16:06:01 UTC | INFO | Top 10 by 12-1 momentum: MRNA (+791%), SNDK (+519%), MU (+306%), DELL (+261%), LITE (+198%), HPE (+178%), OKTA (+175%), AMD (+164%), STX (+159%), WDC (+151%)
+2026-12-01 16:06:01 UTC | INFO | Bot holdings before: none | cash $10000.00
+2026-12-01 16:06:01 UTC | INFO | Portfolio value $10000.00 -> $1000.00 per position; buying 10 new stocks with ~$990.00 each
+2026-12-01 16:06:01 UTC | INFO | Placing BUY order: MRNA 4.0222 shares (entered top 10)
+2026-12-01 16:06:04 UTC | INFO | FILLED BUY MRNA 4.0222 @ $246.61
+2026-12-01 16:06:05 UTC | INFO | Placing BUY order: SNDK 11.0633 shares (entered top 10)
+2026-12-01 16:06:11 UTC | INFO | FILLED BUY SNDK 11.0633 @ $89.40
+2026-12-01 16:06:11 UTC | INFO | Placing BUY order: MU 1.3947 shares (entered top 10)
+2026-12-01 16:06:14 UTC | INFO | FILLED BUY MU 1.3947 @ $709.24
+2026-12-01 16:06:14 UTC | INFO | Placing BUY order: DELL 2.8333 shares (entered top 10)
+2026-12-01 16:06:17 UTC | INFO | FILLED BUY DELL 2.8333 @ $349.58
+2026-12-01 16:06:18 UTC | INFO | Placing BUY order: LITE 1.7274 shares (entered top 10)
+2026-12-01 16:06:21 UTC | INFO | FILLED BUY LITE 1.7274 @ $573.67
+2026-12-01 16:06:21 UTC | INFO | Placing BUY order: HPE 21.4239 shares (entered top 10)
+2026-12-01 16:06:24 UTC | INFO | FILLED BUY HPE 21.4239 @ $46.22
+2026-12-01 16:06:24 UTC | INFO | Placing BUY order: OKTA 4.6226 shares (entered top 10)
+2026-12-01 16:06:27 UTC | INFO | FILLED BUY OKTA 4.6226 @ $213.65
+2026-12-01 16:06:27 UTC | INFO | Placing BUY order: AMD 2.1613 shares (entered top 10)
+2026-12-01 16:06:31 UTC | INFO | FILLED BUY AMD 2.1613 @ $458.60
+2026-12-01 16:06:31 UTC | INFO | Placing BUY order: STX 1.7326 shares (entered top 10)
+2026-12-01 16:06:34 UTC | INFO | FILLED BUY STX 1.7326 @ $572.16
+2026-12-01 16:06:34 UTC | INFO | Placing BUY order: WDC 3.0564 shares (entered top 10)
+2026-12-01 16:06:37 UTC | INFO | FILLED BUY WDC 3.0564 @ $323.58
+2026-12-01 16:06:37 UTC | INFO | Rebalance finished. Holdings: ['MRNA', 'SNDK', 'MU', 'DELL', 'LITE', 'HPE', 'OKTA', 'AMD', 'STX', 'WDC'] | cash $99.10
