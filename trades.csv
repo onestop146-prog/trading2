@@ -9,3 +9,5 @@ date,ticker,side,shares,price,value,reason,order_id
 2026-12-01,AMD,buy,2.1613,458.5993,991.17,entered top 10,8643203e-adcb-4a6d-aab8-296dcab7ee4b
 2026-12-01,STX,buy,1.7326,572.16,991.32,entered top 10,97152d7b-d3d8-4f95-a3d1-9fcd07402f73
 2026-12-01,WDC,buy,3.0564,323.58,988.99,entered top 10,4abc712b-3b47-4e22-aac9-813069276c90
+2026-12-02,WDC,sell,3.0564,334.474,1022.29,dropped out of top 10,b5c291eb-b4df-4c56-b5b6-ebedf3f15a31
+2026-12-02,MPC,buy,2.6114,383.5091,1001.5,entered top 10,decc1f51-d786-4813-affd-c53585b380db
