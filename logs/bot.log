@@ -203,3 +203,17 @@
 2026-12-02 23:18:52 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-02 23:18:52 UTC | INFO | Loaded prices from alpaca: 11 tickers, 10 days (2026-11-18 to 2026-12-02)
 2026-12-02 23:18:52 UTC | INFO | Logged 2026-12-02: bot $10101.94 | SPY benchmark $10321.15 | cash $119.89 | 10 holdings
+2026-12-03 16:26:26 UTC | INFO | ============================================================
+2026-12-03 16:26:26 UTC | INFO | REBALANCE (daily) starting (force=False)
+2026-12-03 16:26:26 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-03 16:26:26 UTC | INFO | Downloaded S&P 500 list: 503 tickers
+2026-12-03 16:26:28 UTC | INFO | Loaded prices from alpaca: 504 tickers, 289 days (2025-10-09 to 2026-12-02)
+2026-12-03 16:26:28 UTC | INFO | Crash filter: SPY $738.86 vs 200-day average $731.88 -> OK, invest
+2026-12-03 16:26:28 UTC | INFO | Top 10 by 12-1 momentum: MRNA (+814%), SNDK (+412%), MU (+247%), DELL (+200%), HPE (+138%), OKTA (+129%), MPC (+122%), STX (+121%), LITE (+115%), VLO (+114%)
+2026-12-03 16:26:28 UTC | INFO | Bot holdings before: {'MRNA': 4.0222, 'SNDK': 11.0633, 'MU': 1.3947, 'DELL': 2.8333, 'LITE': 1.7274, 'HPE': 21.4239, 'OKTA': 4.6226, 'AMD': 2.1613, 'STX': 1.7326, 'MPC': 2.6114} | cash $119.89
+2026-12-03 16:26:28 UTC | INFO | Placing SELL order: AMD 2.1613 shares (dropped out of top 10)
+2026-12-03 16:26:31 UTC | INFO | FILLED SELL AMD 2.1613 @ $490.36
+2026-12-03 16:26:31 UTC | INFO | Portfolio value $10648.49 -> $1064.85 per position; buying 1 new stocks with ~$1054.20 each
+2026-12-03 16:26:31 UTC | INFO | Placing BUY order: VLO 2.9491 shares (entered top 10)
+2026-12-03 16:26:34 UTC | INFO | FILLED BUY VLO 2.9491 @ $357.57
+2026-12-03 16:26:34 UTC | INFO | Rebalance finished. Holdings: ['MRNA', 'SNDK', 'MU', 'DELL', 'LITE', 'HPE', 'OKTA', 'STX', 'MPC', 'VLO'] | cash $125.19

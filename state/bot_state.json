@@ -1,19 +1,19 @@
 {
-  "last_rebalance_date": "2026-12-02",
+  "last_rebalance_date": "2026-12-03",
   "crash_filter_ok": true,
-  "spy_price": 739.05,
-  "spy_200d_average": 731.57,
+  "spy_price": 738.86,
+  "spy_200d_average": 731.88,
   "top_10": [
     "MRNA",
     "SNDK",
     "MU",
     "DELL",
-    "OKTA",
-    "LITE",
     "HPE",
-    "STX",
+    "OKTA",
     "MPC",
-    "AMD"
+    "STX",
+    "LITE",
+    "VLO"
   ],
   "holdings": {
     "MRNA": 4.0222,
@@ -23,10 +23,10 @@
     "LITE": 1.7274,
     "HPE": 21.4239,
     "OKTA": 4.6226,
-    "AMD": 2.1613,
     "STX": 1.7326,
-    "MPC": 2.6114
+    "MPC": 2.6114,
+    "VLO": 2.9491
   },
-  "cash": 119.89,
-  "updated_at_utc": "2026-12-02 16:14:09"
+  "cash": 125.19,
+  "updated_at_utc": "2026-12-03 16:26:34"
 }
