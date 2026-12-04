@@ -13,3 +13,5 @@ date,ticker,side,shares,price,value,reason,order_id
 2026-12-02,MPC,buy,2.6114,383.5091,1001.5,entered top 10,decc1f51-d786-4813-affd-c53585b380db
 2026-12-03,AMD,sell,2.1613,490.36,1059.82,dropped out of top 10,17319d5c-0cf2-4006-8931-d983bcd23b4c
 2026-12-03,VLO,buy,2.9491,357.57,1054.51,entered top 10,bf75bdff-dc2c-46e6-bc57-333694541758
+2026-12-04,VLO,sell,2.9491,351.41,1036.34,dropped out of top 10,66f28598-0af0-4f27-8963-b6a57762c127
+2026-12-04,AMD,buy,2.2591,448.6266,1013.49,entered top 10,a91bfacd-ed46-43d4-8919-8dac9b1a2571
