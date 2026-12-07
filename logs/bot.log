@@ -270,3 +270,7 @@
 2026-12-07 15:00:01 UTC | INFO | Placing SELL order: MPC 2.6114 shares (crash filter: SPY below 200-day average)
 2026-12-07 15:00:04 UTC | INFO | FILLED SELL MPC 2.6114 @ $372.98
 2026-12-07 15:00:04 UTC | INFO | Rebalance finished. Holdings: none | cash $9708.14
+2026-12-07 16:10:48 UTC | INFO | ============================================================
+2026-12-07 16:10:48 UTC | INFO | REBALANCE (daily) starting (force=False)
+2026-12-07 16:10:48 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-07 16:10:48 UTC | INFO | Already rebalanced today (2026-12-07). Nothing to do.
