@@ -15,3 +15,13 @@ date,ticker,side,shares,price,value,reason,order_id
 2026-12-03,VLO,buy,2.9491,357.57,1054.51,entered top 10,bf75bdff-dc2c-46e6-bc57-333694541758
 2026-12-04,VLO,sell,2.9491,351.41,1036.34,dropped out of top 10,66f28598-0af0-4f27-8963-b6a57762c127
 2026-12-04,AMD,buy,2.2591,448.6266,1013.49,entered top 10,a91bfacd-ed46-43d4-8919-8dac9b1a2571
+2026-12-07,MRNA,sell,4.0222,253.63,1020.15,crash filter: SPY below 200-day average,bb3d0a73-23e0-40f6-a9da-5fad06c9f9db
+2026-12-07,SNDK,sell,11.0633,91.0258,1007.05,crash filter: SPY below 200-day average,89050389-f14a-488e-8fdc-55b52ee2030f
+2026-12-07,MU,sell,1.3947,660.0,920.5,crash filter: SPY below 200-day average,2c31d1e5-5e76-4683-8182-f84295417f94
+2026-12-07,DELL,sell,2.8333,328.8018,931.59,crash filter: SPY below 200-day average,bdd4bd47-aecb-444b-82e9-0f7f5ad4d58e
+2026-12-07,LITE,sell,1.7274,539.08,931.21,crash filter: SPY below 200-day average,48fd8fdb-9b5f-4a8a-b695-2bdbafa524b0
+2026-12-07,HPE,sell,21.4239,44.12,945.22,crash filter: SPY below 200-day average,679c48ec-2471-44e4-83a5-1d6713267cc5
+2026-12-07,OKTA,sell,4.6226,218.38,1009.48,crash filter: SPY below 200-day average,5d032fde-c6b0-40ac-b950-7275dfc1bf07
+2026-12-07,AMD,sell,2.2591,421.3672,951.91,crash filter: SPY below 200-day average,79293ebb-2936-4c47-98ce-065dbc6c250c
+2026-12-07,STX,sell,1.7326,501.54,868.97,crash filter: SPY below 200-day average,10c85161-4aef-4413-be58-4a8c3a99189d
+2026-12-07,MPC,sell,2.6114,372.9838,974.01,crash filter: SPY below 200-day average,2a5da411-1795-4da7-a32c-e0fa66c45338

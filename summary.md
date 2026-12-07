@@ -2,7 +2,7 @@
 
 > PAPER TRADING ONLY - no real money is involved.
 
-_Last updated: 2026-12-04 22:22 UTC_
+_Last updated: 2026-12-07 15:00 UTC_
 
 Tracking since **2026-11-19** (latest: 2026-12-04)
 
@@ -14,31 +14,30 @@ Tracking since **2026-11-19** (latest: 2026-12-04)
 
 **Return vs SPY:** +1.37% (ahead of the benchmark)
 
-**Win rate:** 67% of 3 closed trades were sold for a profit
+**Win rate:** 38% of 13 closed trades were sold for a profit
 
 ![Bot vs SPY](performance_chart.png)
 
 ## Current holdings
 
-| Ticker | Shares | Avg cost | Last price | Value | Gain/loss |
-|---|---|---|---|---|---|
-| AMD | 2.2591 | $448.63 | $451.14 | $1,019.17 | +0.56% |
-| DELL | 2.8333 | $349.58 | $355.17 | $1,006.30 | +1.60% |
-| HPE | 21.4239 | $46.22 | $46.22 | $990.21 | +0.00% |
-| LITE | 1.7274 | $573.67 | $577.87 | $998.21 | +0.73% |
-| MPC | 2.6114 | $383.51 | $376.21 | $982.43 | -1.90% |
-| MRNA | 4.0222 | $246.61 | $253.34 | $1,018.98 | +2.73% |
-| MU | 1.3947 | $709.24 | $727.08 | $1,014.06 | +2.52% |
-| OKTA | 4.6226 | $213.65 | $228.41 | $1,055.85 | +6.91% |
-| SNDK | 11.0633 | $89.40 | $102.46 | $1,133.55 | +14.61% |
-| STX | 1.7326 | $572.16 | $543.12 | $941.01 | -5.08% |
+None - the bot is 100% in cash.
 
-Cash: $148.04
+Cash: $9,708.14
 
 ## Recent trades
 
 | Date | Ticker | Buy/Sell | Shares | Price | Value | Reason |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | MPC | SELL | 2.6114 | $372.98 | $974.01 | crash filter: SPY below 200-day average |
+| 2026-12-07 | STX | SELL | 1.7326 | $501.54 | $868.97 | crash filter: SPY below 200-day average |
+| 2026-12-07 | AMD | SELL | 2.2591 | $421.37 | $951.91 | crash filter: SPY below 200-day average |
+| 2026-12-07 | OKTA | SELL | 4.6226 | $218.38 | $1,009.48 | crash filter: SPY below 200-day average |
+| 2026-12-07 | HPE | SELL | 21.4239 | $44.12 | $945.22 | crash filter: SPY below 200-day average |
+| 2026-12-07 | LITE | SELL | 1.7274 | $539.08 | $931.21 | crash filter: SPY below 200-day average |
+| 2026-12-07 | DELL | SELL | 2.8333 | $328.80 | $931.59 | crash filter: SPY below 200-day average |
+| 2026-12-07 | MU | SELL | 1.3947 | $660.00 | $920.50 | crash filter: SPY below 200-day average |
+| 2026-12-07 | SNDK | SELL | 11.0633 | $91.03 | $1,007.05 | crash filter: SPY below 200-day average |
+| 2026-12-07 | MRNA | SELL | 4.0222 | $253.63 | $1,020.15 | crash filter: SPY below 200-day average |
 | 2026-12-04 | AMD | BUY | 2.2591 | $448.63 | $1,013.49 | entered top 10 |
 | 2026-12-04 | VLO | SELL | 2.9491 | $351.41 | $1,036.34 | dropped out of top 10 |
 | 2026-12-03 | VLO | BUY | 2.9491 | $357.57 | $1,054.51 | entered top 10 |
@@ -54,8 +53,7 @@ Cash: $148.04
 | 2026-12-01 | DELL | BUY | 2.8333 | $349.58 | $990.47 | entered top 10 |
 | 2026-12-01 | MU | BUY | 1.3947 | $709.24 | $989.18 | entered top 10 |
 | 2026-12-01 | SNDK | BUY | 11.0633 | $89.40 | $989.07 | entered top 10 |
-| 2026-12-01 | MRNA | BUY | 4.0222 | $246.61 | $991.92 | entered top 10 |
 
-Showing the latest 16 of 16 trades. All trades: [trades.csv](trades.csv)
+Showing the latest 25 of 26 trades. All trades: [trades.csv](trades.csv)
 
 Files: [trades.csv](trades.csv) · [performance.csv](performance.csv) · [log](logs/bot.log) · [backtest](backtest/backtest_results.md)

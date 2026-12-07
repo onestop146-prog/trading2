@@ -241,3 +241,32 @@
 2026-12-04 22:22:04 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-04 22:22:05 UTC | INFO | Loaded prices from alpaca: 11 tickers, 10 days (2026-11-20 to 2026-12-04)
 2026-12-04 22:22:05 UTC | INFO | Logged 2026-12-04: bot $10307.82 | SPY benchmark $10170.56 | cash $148.04 | 10 holdings
+2026-12-07 14:59:30 UTC | INFO | ============================================================
+2026-12-07 14:59:30 UTC | INFO | REBALANCE (daily) starting (force=False)
+2026-12-07 14:59:30 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-07 14:59:30 UTC | INFO | Downloaded S&P 500 list: 503 tickers
+2026-12-07 14:59:33 UTC | INFO | Loaded prices from alpaca: 504 tickers, 289 days (2025-10-13 to 2026-12-04)
+2026-12-07 14:59:33 UTC | INFO | Crash filter: SPY $728.08 vs 200-day average $732.42 -> BELOW average, hold cash
+2026-12-07 14:59:33 UTC | INFO | Top 10 by 12-1 momentum: MRNA (+926%), SNDK (+434%), MU (+240%), DELL (+182%), HPE (+129%), AMD (+125%), OKTA (+121%), STX (+117%), MPC (+110%), VLO (+109%)
+2026-12-07 14:59:33 UTC | INFO | Bot holdings before: {'MRNA': 4.0222, 'SNDK': 11.0633, 'MU': 1.3947, 'DELL': 2.8333, 'LITE': 1.7274, 'HPE': 21.4239, 'OKTA': 4.6226, 'AMD': 2.2591, 'STX': 1.7326, 'MPC': 2.6114} | cash $148.04
+2026-12-07 14:59:33 UTC | INFO | Placing SELL order: MRNA 4.0222 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:36 UTC | INFO | FILLED SELL MRNA 4.0222 @ $253.63
+2026-12-07 14:59:36 UTC | INFO | Placing SELL order: SNDK 11.0633 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:39 UTC | INFO | FILLED SELL SNDK 11.0633 @ $91.03
+2026-12-07 14:59:39 UTC | INFO | Placing SELL order: MU 1.3947 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:42 UTC | INFO | FILLED SELL MU 1.3947 @ $660.00
+2026-12-07 14:59:42 UTC | INFO | Placing SELL order: DELL 2.8333 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:45 UTC | INFO | FILLED SELL DELL 2.8333 @ $328.80
+2026-12-07 14:59:45 UTC | INFO | Placing SELL order: LITE 1.7274 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:48 UTC | INFO | FILLED SELL LITE 1.7274 @ $539.08
+2026-12-07 14:59:48 UTC | INFO | Placing SELL order: HPE 21.4239 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:51 UTC | INFO | FILLED SELL HPE 21.4239 @ $44.12
+2026-12-07 14:59:51 UTC | INFO | Placing SELL order: OKTA 4.6226 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:55 UTC | INFO | FILLED SELL OKTA 4.6226 @ $218.38
+2026-12-07 14:59:55 UTC | INFO | Placing SELL order: AMD 2.2591 shares (crash filter: SPY below 200-day average)
+2026-12-07 14:59:58 UTC | INFO | FILLED SELL AMD 2.2591 @ $421.37
+2026-12-07 14:59:58 UTC | INFO | Placing SELL order: STX 1.7326 shares (crash filter: SPY below 200-day average)
+2026-12-07 15:00:01 UTC | INFO | FILLED SELL STX 1.7326 @ $501.54
+2026-12-07 15:00:01 UTC | INFO | Placing SELL order: MPC 2.6114 shares (crash filter: SPY below 200-day average)
+2026-12-07 15:00:04 UTC | INFO | FILLED SELL MPC 2.6114 @ $372.98
+2026-12-07 15:00:04 UTC | INFO | Rebalance finished. Holdings: none | cash $9708.14
