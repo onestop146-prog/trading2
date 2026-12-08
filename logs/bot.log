@@ -292,3 +292,8 @@
 2026-12-08 16:06:12 UTC | INFO | REBALANCE (daily) starting (force=False)
 2026-12-08 16:06:12 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-08 16:06:12 UTC | INFO | Already rebalanced today (2026-12-08). Nothing to do.
+2026-12-08 22:26:33 UTC | INFO | ============================================================
+2026-12-08 22:26:33 UTC | INFO | DAILY PERFORMANCE LOG starting
+2026-12-08 22:26:33 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-08 22:26:33 UTC | INFO | Loaded prices from alpaca: 1 tickers, 10 days (2026-11-24 to 2026-12-08)
+2026-12-08 22:26:33 UTC | INFO | Logged 2026-12-08: bot $9708.14 | SPY benchmark $10118.60 | cash $9708.14 | 0 holdings
