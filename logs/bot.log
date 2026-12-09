@@ -306,3 +306,8 @@
 2026-12-09 15:35:19 UTC | INFO | Top 10 by 12-1 momentum: MRNA (+818%), SNDK (+265%), MU (+191%), DELL (+139%), AMD (+106%), SN (+106%), VLO (+102%), MPC (+98%), OKTA (+96%), HPE (+95%)
 2026-12-09 15:35:19 UTC | INFO | Bot holdings before: none | cash $9708.14
 2026-12-09 15:35:19 UTC | INFO | Rebalance finished. Holdings: none | cash $9708.14
+2026-12-09 22:36:39 UTC | INFO | ============================================================
+2026-12-09 22:36:39 UTC | INFO | DAILY PERFORMANCE LOG starting
+2026-12-09 22:36:39 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-09 22:36:40 UTC | INFO | Loaded prices from alpaca: 1 tickers, 10 days (2026-11-25 to 2026-12-09)
+2026-12-09 22:36:40 UTC | INFO | Logged 2026-12-09: bot $9708.14 | SPY benchmark $10124.04 | cash $9708.14 | 0 holdings
