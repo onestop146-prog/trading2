@@ -1,8 +1,8 @@
 {
-  "last_rebalance_date": "2026-12-09",
+  "last_rebalance_date": "2026-12-10",
   "crash_filter_ok": false,
-  "spy_price": 724.36,
-  "spy_200d_average": 732.84,
+  "spy_price": 724.75,
+  "spy_200d_average": 733.05,
   "top_10": [
     "MRNA",
     "SNDK",
@@ -17,5 +17,5 @@
   ],
   "holdings": {},
   "cash": 9708.14,
-  "updated_at_utc": "2026-12-09 15:35:19"
+  "updated_at_utc": "2026-12-10 15:40:56"
 }
