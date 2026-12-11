@@ -1,21 +1,21 @@
 {
-  "last_rebalance_date": "2026-12-10",
+  "last_rebalance_date": "2026-12-11",
   "crash_filter_ok": false,
-  "spy_price": 724.75,
-  "spy_200d_average": 733.05,
+  "spy_price": 703.5,
+  "spy_200d_average": 733.13,
   "top_10": [
     "MRNA",
     "SNDK",
     "MU",
     "DELL",
     "AMD",
-    "SN",
-    "VLO",
     "MPC",
+    "SN",
     "OKTA",
+    "VLO",
     "HPE"
   ],
   "holdings": {},
   "cash": 9708.14,
-  "updated_at_utc": "2026-12-10 15:40:56"
+  "updated_at_utc": "2026-12-11 15:30:49"
 }
