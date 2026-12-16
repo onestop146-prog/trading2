@@ -2,17 +2,17 @@
 
 > PAPER TRADING ONLY - no real money is involved.
 
-_Last updated: 2026-12-16 15:37 UTC_
+_Last updated: 2026-12-16 22:07 UTC_
 
-Tracking since **2026-11-19** (latest: 2026-12-15)
+Tracking since **2026-11-19** (latest: 2026-12-16)
 
 | Metric | Bot | SPY benchmark |
 |---|---|---|
-| Value | $9,708.14 | $9,618.65 |
-| Total return | -2.92% | -3.81% |
+| Value | $9,708.14 | $9,724.53 |
+| Total return | -2.92% | -2.75% |
 | Max drawdown | -8.09% | -6.85% |
 
-**Return vs SPY:** +0.89% (ahead of the benchmark)
+**Return vs SPY:** -0.16% (behind the benchmark)
 
 **Win rate:** 38% of 13 closed trades were sold for a profit
 
