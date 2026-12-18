@@ -407,3 +407,12 @@
 2026-12-18 14:41:44 UTC | INFO | REBALANCE (daily) starting (force=False)
 2026-12-18 14:41:44 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-18 14:41:45 UTC | INFO | Only 12 minutes since the open; too early. Nothing to do.
+2026-12-18 15:33:57 UTC | INFO | ============================================================
+2026-12-18 15:33:57 UTC | INFO | REBALANCE (daily) starting (force=False)
+2026-12-18 15:33:57 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-18 15:33:57 UTC | INFO | Downloaded S&P 500 list: 503 tickers
+2026-12-18 15:34:00 UTC | INFO | Loaded prices from alpaca: 504 tickers, 289 days (2025-10-24 to 2026-12-17)
+2026-12-18 15:34:00 UTC | INFO | Crash filter: SPY $716.80 vs 200-day average $731.28 -> BELOW average, hold cash
+2026-12-18 15:34:00 UTC | INFO | Top 10 by 12-1 momentum: MRNA (+592%), SNDK (+281%), MU (+207%), DELL (+144%), AMD (+141%), VLO (+127%), MPC (+126%), APA (+101%), PSX (+100%), BE (+98%)
+2026-12-18 15:34:01 UTC | INFO | Bot holdings before: none | cash $9708.14
+2026-12-18 15:34:01 UTC | INFO | Rebalance finished. Holdings: none | cash $9708.14
