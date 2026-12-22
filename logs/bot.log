@@ -434,3 +434,7 @@
 2026-12-21 22:26:43 UTC | INFO | REBALANCE (daily) starting (force=False)
 2026-12-21 22:26:43 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-21 22:26:43 UTC | INFO | Market is not open right now. Nothing to do.
+2026-12-22 20:17:40 UTC | INFO | ============================================================
+2026-12-22 20:17:40 UTC | INFO | REBALANCE (daily) starting (force=False)
+2026-12-22 20:17:40 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-22 20:17:41 UTC | WARNING | It's 348 minutes after the open (GitHub was very late); skipping today. You can run the workflow manually with force=true.
