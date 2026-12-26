@@ -465,3 +465,7 @@
 2026-12-25 19:39:15 UTC | INFO | REBALANCE (daily) starting (force=False)
 2026-12-25 19:39:15 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-25 19:39:15 UTC | INFO | 2026-12-25 is not a trading day (weekend or market holiday). Nothing to do.
+2026-12-26 01:29:08 UTC | INFO | ============================================================
+2026-12-26 01:29:08 UTC | INFO | DAILY PERFORMANCE LOG starting
+2026-12-26 01:29:08 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2026-12-26 01:29:08 UTC | INFO | 2026-12-25 is not a trading day (weekend or holiday). Nothing to log.
