@@ -500,3 +500,8 @@
 2026-12-31 20:49:54 UTC | INFO | REBALANCE (daily) starting (force=False)
 2026-12-31 20:49:54 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
 2026-12-31 20:49:54 UTC | WARNING | It's 380 minutes after the open (GitHub was very late); skipping today. You can run the workflow manually with force=true.
+2027-01-01 01:59:33 UTC | INFO | ============================================================
+2027-01-01 01:59:33 UTC | INFO | DAILY PERFORMANCE LOG starting
+2027-01-01 01:59:33 UTC | INFO | Connected to Alpaca PAPER account PA3...PJ
+2027-01-01 01:59:33 UTC | INFO | Loaded prices from alpaca: 1 tickers, 10 days (2026-12-17 to 2026-12-31)
+2027-01-01 01:59:33 UTC | INFO | Logged 2026-12-31: bot $9708.14 | SPY benchmark $10105.33 | cash $9708.14 | 0 holdings
